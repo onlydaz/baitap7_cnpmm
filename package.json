@@ -1,0 +1,65 @@
+{
+  "name": "react-cart-library",
+  "version": "1.0.0",
+  "description": "A modern, reusable shopping cart UI library with React components. Features include Cart, Button, Input, Modal, Card, and CartItem components with Tailwind CSS styling.",
+  "type": "module",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react",
+    "cart",
+    "shopping-cart",
+    "ui-library",
+    "components",
+    "tailwind",
+    "ecommerce",
+    "typescript",
+    "javascript"
+  ],
+  "author": {
+    "name": "Nguyễn Duy Đạt",
+    "email": "nguyenduydat.1300@gmail.com",
+    "url": "https://github.com/onlydaz"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/onlydaz/react-cart-library.git"
+  },
+  "bugs": {
+    "url": "https://github.com/onlydaz/react-cart-library/issues"
+  },
+  "homepage": "https://github.com/onlydaz/react-cart-library#readme",
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
+    "@babel/preset-react": "^7.27.1",
+    "@rollup/plugin-babel": "^6.0.4",
+    "@rollup/plugin-commonjs": "^28.0.6",
+    "@rollup/plugin-node-resolve": "^16.0.1",
+    "@rollup/plugin-typescript": "^11.1.5",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^5.0.2",
+    "rollup": "^4.50.1",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
